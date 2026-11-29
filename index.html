@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>for Nisa ♡</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@1&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="floating"></div>
+
+<div class="doll doll-left">🧸</div>
+<div class="doll doll-right">🐰</div>
+<div class="flower flower-left">🌸</div>
+<div class="flower flower-right">🌷</div>
+
+<div class="card">
+  <div class="top-decor">🌸 🧸 💙 🌷 🩷</div>
+  <span class="badge">💌 for Nisa ♡</span>
+
+  <h1>Thank You Nisa,<br>For Being With Me</h1>
+  <p class="subtitle">🌸 a little page, just for you, Nisa 🌸</p>
+
+  <div class="gallery">
+    <div class="photo-wrap w1"><img src="gambar1.jpeg"><span>🌸 my fav - Nisa</span></div>
+    <div class="photo-wrap w2"><img src="gambar2.jpeg"><span>💙 cutie Nisa</span></div>
+    <div class="photo-wrap w3"><img src="gambar3.jpeg"><span>🧸 hug me, Nisa</span></div>
+    <div class="photo-wrap w4"><img src="gambar4.jpeg"><span>🩷 my love Nisa</span></div>
+  </div>
+
+  <div class="letter">
+    <p>Hi Nisa, 🌸</p>
+    <p>
+      Thank you for staying with me.<br>
+      Thank you for understanding me,<br>
+      even on the days when I don't understand myself.
+    </p>
+    <p>
+      Thank you for your patience, for your soft heart,<br>
+      and for loving me in the simplest, most sincere way. 💙
+    </p>
+    <p>
+      I may not be perfect, Nisa, but with you,<br>
+      I always want to be better. 🧸
+    </p>
+    <p class="sign">— always yours, for Nisa ♡</p>
+    <p class="mini">🌸 🩷 💙 🐰 🧸 🌷</p>
+  </div>
+
+  <div class="player">
+    <img src="gambar1.jpg" class="cover">
+    <div class="song-info">
+      <b>🌸 Our Song For Nisa 💙</b>
+      <span>play this while you read this, ok?</span>
+    </div>
+    <button id="playBtn" onclick="togglePlay()">▶</button>
+  </div>
+  <p class="tap">tap ▶ to play our song 🎀</p>
+
+  <div class="bottom-decor">🧸 🌸 💙 🩷 🌷 🐰</div>
+</div>
+
+<audio id="lagu" loop>
+  <source src="lagu.mp3.mpeg" type="audio/mpeg">
+</audio>
+
+<script>
+  const emojis = ['🌸','🌷','🧸','🐰','💙','🩷','🎀','🌼','💐'];
+  setInterval(()=>{
+    let h = document.createElement('div');
+    h.className = 'float-item';
+    h.innerHTML = emojis[Math.floor(Math.random()*emojis.length)];
+    h.style.left = Math.random()*100 + 'vw';
+    h.style.fontSize = (16 + Math.random()*22) + 'px';
+    document.querySelector('.floating').appendChild(h);
+    setTimeout(()=>h.remove(), 5000);
+  }, 500);
+
+  let isPlaying = false;
+  function togglePlay(){
+    let audio = document.getElementById('lagu');
+    let btn = document.getElementById('playBtn');
+    if(!isPlaying){ audio.play(); btn.innerHTML = '❚❚'; isPlaying = true; }
+    else { audio.pause(); btn.innerHTML = '▶'; isPlaying = false; }
+  }
+</script>
+
+</body>
+</html>
