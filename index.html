@@ -1,91 +1,131 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>for Nisa ♡</title>
+<title>Surat Untukmu 💌</title>
 <link rel="stylesheet" href="style.css">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@1&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
-<body>
+<body data-tema="pink">
 
-<div class="floating"></div>
+<audio id="musik" loop><source src="kau-rumahku.mp4" type="audio/mpeg"></audio>
 
-<div class="doll doll-left">🧸</div>
-<div class="doll doll-right">🐰</div>
-<div class="flower flower-left">🌸</div>
-<div class="flower flower-right">🌷</div>
-
-<div class="card">
-  <div class="top-decor">🌸 🧸 💙 🌷 🩷</div>
-  <span class="badge">💌 for Nisa ♡</span>
-
-  <h1>Thank You Nisa,<br>For Being With Me</h1>
-  <p class="subtitle">🌸 a little page, just for you, Nisa 🌸</p>
-
-  <div class="gallery">
-    <div class="photo-wrap w1"><img src="gambar1.jpeg"><span>🌸 my fav - Nisa</span></div>
-    <div class="photo-wrap w2"><img src="gambar2.jpeg"><span>💙 cutie Nisa</span></div>
-    <div class="photo-wrap w3"><img src="gambar3.jpeg"><span>🧸 hug me, Nisa</span></div>
-    <div class="photo-wrap w4"><img src="gambar4.jpeg"><span>🩷 my love Nisa</span></div>
+<div class="top-bar">
+  <button class="tombol-musik" id="btnMusik" onclick="putarMusik()">🎧 Putar Lagunya 💗</button>
+  <div class="warna-wrap">
+    <div class="dot pink" onclick="gantiWarna('pink')" title="Pink"></div>
+    <div class="dot lilac" onclick="gantiWarna('lilac')" title="Lilac"></div>
+    <div class="dot biru" onclick="gantiWarna('biru')" title="Biru"></div>
+    <div class="dot mint" onclick="gantiWarna('mint')" title="Mint"></div>
   </div>
-
-  <div class="letter">
-    <p>Hi Nisa, 🌸</p>
-    <p>
-      Thank you for staying with me.<br>
-      Thank you for understanding me,<br>
-      even on the days when I don't understand myself.
-    </p>
-    <p>
-      Thank you for your patience, for your soft heart,<br>
-      and for loving me in the simplest, most sincere way. 💙
-    </p>
-    <p>
-      I may not be perfect, Nisa, but with you,<br>
-      I always want to be better. 🧸
-    </p>
-    <p class="sign">— always yours, for Nisa ♡</p>
-    <p class="mini">🌸 🩷 💙 🐰 🧸 🌷</p>
-  </div>
-
-  <div class="player">
-    <img src="gambar1.jpeg" class="cover">
-    <div class="song-info">
-      <b>🌸 Our Song For Nisa 💙</b>
-      <span>play this while you read this, ok?</span>
-    </div>
-    <button id="playBtn" onclick="togglePlay()">▶</button>
-  </div>
-  <p class="tap">tap ▶ to play our song 🎀</p>
-
-  <div class="bottom-decor">🧸 🌸 💙 🩷 🌷 🐰</div>
 </div>
 
-<audio id="lagu" loop>
-  <source src="lagu.mpeg" type="audio/mpeg">
-</audio>
+<div class="love" id="love"></div>
+
+<!-- HALAMAN 1 -->
+<div class="card" id="page1">
+  <div class="icon-top">🎀✨</div>
+  <h1>Haii, Sayangku 💗</h1>
+  <p>Ada surat spesial buat kamu nih.<br>Dari aku, untuk cewek paling aku sayang di dunia ini.</p>
+  <div class="mailbox" onclick="buka()">📬</div>
+  <div class="tap">KLIK KOTAK SURATNYA 👆</div>
+  <p class="tap-musik">pilih warna dulu di atas, terus klik suratnya 🎶</p>
+  <div class="foto-frame"><span class="chip">💌 1 surat cinta</span><span class="chip">👩‍❤️‍👩 untuk kita</span><span class="chip">🎮 ada game-nya</span></div>
+  <p class="footer">dibuat dengan sepenuh hati, khusus untukmu</p>
+</div>
+
+<!-- HALAMAN 2 PUISI -->
+<div class="card hidden" id="page2">
+  <div class="couple">👩‍❤️‍👩</div>
+  <div class="nama-couple">AKU 💗 KAMU</div>
+  <h1>Surat Untukmu 💌</h1>
+  <p>Baca pelan-pelan ya, ini dari hati aku yang paling dalam...</p>
+  <div class="puisi">
+    <h2>✨ Puisi Untuk Kita ✨</h2>
+    <p>Di antara jutaan manusia,<br>hatiku memilih untuk jatuh padamu,<br>bukan karena kamu sempurna,<br>tapi karena bersamamu aku merasa pulang.<br><br>
+    Kamu adalah cewek itu,<br>yang tawanya menenangkan badai di kepalaku,<br>yang pelukannya adalah rumah paling aman,<br>yang genggamannya tak pernah ingin kulepas.<br><br>
+    Orang bilang cinta kami berbeda,<br>tapi bagiku cinta tak pernah butuh izin,<br>ia hanya butuh dua hati yang saling memilih,<br>dan hatiku, sudah memilihmu, setiap hari.<br><br>
+    <b>Karena untukku, kamu bukan sekadar sayang,<br>kamu adalah rumah, doa, dan masa depanku. 💗</b></p>
+  </div>
+  <button class="pink" onclick="keGame()">Lanjut Main Game Dulu 🎮💗</button>
+</div>
+
+<!-- HALAMAN 3 GAME -->
+<div class="card hidden" id="page3">
+  <div class="game-icon">🎮💗</div>
+  <h1>Tangkap Hati Aku!</h1>
+  <p>Klik hati yang jatuh, kumpulin <b>10 hati</b> biar bisa lanjut!<br>Kalau kelewat, ulang lagi yaa 🥺</p>
+  <p class="skor">Hati Kamu: <span id="skor">0</span> / 10</p>
+  <div class="game-area" id="gameArea"></div>
+  <button class="pink" id="btnMulai" onclick="mulaiGame()">MULAI GAME 💗</button>
+  <p id="menang" class="hidden akhir-text">YEYY KAMU DAPET 10 HATI AKU!! 💗</p>
+  <button class="pink hidden" id="btnLanjutAkhir" onclick="keAkhir()">Lanjut ke Penutup 🎁</button>
+</div>
+
+<!-- HALAMAN 4 PENUTUP -->
+<div class="card hidden" id="page4">
+  <div class="hati-besar">💗</div>
+  <div class="couple kecil">👩‍❤️‍👩</div>
+  <h1>Janji Ya? 🥺</h1>
+  <p>Mau gak kita tetap sama-sama terus?<br>Saling peluk kalau capek, saling genggam kalau takut,<br>dan saling sayang setiap hari?</p>
+  <div class="btn-flex">
+    <button class="pink flex1" onclick="diterima()">MAU!! 💗</button>
+    <button id="btnGak" class="btn-gak flex1" onmouseover="kabur()">Gak 🥺</button>
+  </div>
+  <p id="akhir" class="hidden akhir-text">YEYYY!! LUV YOUU PALING BANYAKK!! 👩‍❤️‍👩💗<br>Screenshot ini kirim ke aku yaa 📸</p>
+  <p class="footer">- dari cewekmu yang paling sayang kamu -</p>
+</div>
 
 <script>
-  const emojis = ['🌸','🌷','🧸','🐰','💙','🩷','🎀','🌼','💐'];
-  setInterval(()=>{
-    let h = document.createElement('div');
-    h.className = 'float-item';
-    h.innerHTML = emojis[Math.floor(Math.random()*emojis.length)];
-    h.style.left = Math.random()*100 + 'vw';
-    h.style.fontSize = (16 + Math.random()*22) + 'px';
-    document.querySelector('.floating').appendChild(h);
-    setTimeout(()=>h.remove(), 5000);
-  }, 500);
+let box=document.getElementById('love');
+let emojis=['💗','💖','💕','💘','💝','🎀','✨','🌸','💜','🩷'];
+for(let i=0;i<50;i++){let s=document.createElement('span');s.innerText=emojis[Math.floor(Math.random()*emojis.length)];s.style.left=Math.random()*100+'vw';s.style.fontSize=(14+Math.random()*22)+'px';s.style.animationDuration=(3+Math.random()*5)+'s';s.style.animationDelay=(Math.random()*6)+'s';box.appendChild(s);}
 
-  let isPlaying = false;
-  function togglePlay(){
-    let audio = document.getElementById('lagu');
-    let btn = document.getElementById('playBtn');
-    if(!isPlaying){ audio.play(); btn.innerHTML = '❚❚'; isPlaying = true; }
-    else { audio.pause(); btn.innerHTML = '▶'; isPlaying = false; }
-  }
+function gantiWarna(w){document.body.setAttribute('data-tema',w);}
+
+let musik=document.getElementById('musik');
+let btnMusik=document.getElementById('btnMusik');
+let lagiMain=false;
+function putarMusik(){
+  if(lagiMain){musik.pause();btnMusik.innerText='🎧 Putar Lagunya 💗';lagiMain=false;}
+  else{musik.play();btnMusik.innerText='⏸️ Pause Dulu 💗';lagiMain=true;}
+}
+function buka(){
+  document.getElementById('page1').classList.add('hidden');
+  document.getElementById('page2').classList.remove('hidden');
+  musik.play();btnMusik.innerText='⏸️ Pause Dulu 💗';lagiMain=true;
+  window.scrollTo(0,0);
+}
+function keGame(){document.getElementById('page2').classList.add('hidden');document.getElementById('page3').classList.remove('hidden');}
+function keAkhir(){document.getElementById('page3').classList.add('hidden');document.getElementById('page4').classList.remove('hidden');}
+function kabur(){let b=document.getElementById('btnGak');b.style.position='absolute';b.style.left=Math.random()*180+'px';b.style.top=Math.random()*180+'px';}
+function diterima(){document.getElementById('akhir').classList.remove('hidden');}
+
+let skor=0, intervalGame;
+function mulaiGame(){
+  skor=0;document.getElementById('skor').innerText=skor;
+  document.getElementById('btnMulai').classList.add('hidden');
+  document.getElementById('menang').classList.add('hidden');
+  document.getElementById('btnLanjutAkhir').classList.add('hidden');
+  let area=document.getElementById('gameArea');area.innerHTML='';
+  clearInterval(intervalGame);
+  intervalGame=setInterval(()=>{
+    if(skor>=10) return;
+    let h=document.createElement('div');
+    h.className='hati-game';h.innerText=['💗','💖','💕','🩷'][Math.floor(Math.random()*4)];
+    h.style.left=Math.random()*85+'%';
+    h.onclick=()=>{
+      skor++;document.getElementById('skor').innerText=skor;h.remove();
+      if(skor>=10){
+        clearInterval(intervalGame);
+        document.getElementById('menang').classList.remove('hidden');
+        document.getElementById('btnLanjutAkhir').classList.remove('hidden');
+      }
+    };
+    area.appendChild(h);
+    setTimeout(()=>{h.remove()},3000);
+  },700);
+}
 </script>
-
 </body>
 </html>
